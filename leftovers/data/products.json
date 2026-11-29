@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Сметана",
+    "is_packaged": true,
+    "package_size": 250,
+    "unit": "g",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Молоко",
+    "is_packaged": true,
+    "package_size": 1000,
+    "unit": "ml",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Вершки",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "ml",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Масло вершкове",
+    "is_packaged": true,
+    "package_size": 180,
+    "unit": "g",
+    "shelf_life_days": 30
+  },
+  {
+    "name": "Сир твердий",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "g",
+    "shelf_life_days": 14
+  },
+  {
+    "name": "Сир кисломолочний",
+    "is_packaged": true,
+    "package_size": 350,
+    "unit": "g",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Йогурт натуральний",
+    "is_packaged": true,
+    "package_size": 350,
+    "unit": "g",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Моцарела",
+    "is_packaged": true,
+    "package_size": 125,
+    "unit": "g",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Пармезан",
+    "is_packaged": true,
+    "package_size": 150,
+    "unit": "g",
+    "shelf_life_days": 30
+  },
+  {
+    "name": "Фета",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "g",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Яйця",
+    "is_packaged": true,
+    "package_size": 10,
+    "unit": "pcs",
+    "shelf_life_days": 25
+  },
+  {
+    "name": "Борошно",
+    "is_packaged": true,
+    "package_size": 1000,
+    "unit": "g",
+    "shelf_life_days": 365
+  },
+  {
+    "name": "Цукор",
+    "is_packaged": true,
+    "package_size": 1000,
+    "unit": "g",
+    "shelf_life_days": 730
+  },
+  {
+    "name": "Рис",
+    "is_packaged": true,
+    "package_size": 800,
+    "unit": "g",
+    "shelf_life_days": 365
+  },
+  {
+    "name": "Гречка",
+    "is_packaged": true,
+    "package_size": 800,
+    "unit": "g",
+    "shelf_life_days": 365
+  },
+  {
+    "name": "Макарони",
+    "is_packaged": true,
+    "package_size": 400,
+    "unit": "g",
+    "shelf_life_days": 365
+  },
+  {
+    "name": "Вівсяні пластівці",
+    "is_packaged": true,
+    "package_size": 500,
+    "unit": "g",
+    "shelf_life_days": 180
+  },
+  {
+    "name": "Сухарі панірувальні",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "g",
+    "shelf_life_days": 180
+  },
+  {
+    "name": "Олія соняшникова",
+    "is_packaged": true,
+    "package_size": 850,
+    "unit": "ml",
+    "shelf_life_days": 180
+  },
+  {
+    "name": "Олія оливкова",
+    "is_packaged": true,
+    "package_size": 500,
+    "unit": "ml",
+    "shelf_life_days": 180
+  },
+  {
+    "name": "Соєвий соус",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "ml",
+    "shelf_life_days": 90
+  },
+  {
+    "name": "Томатна паста",
+    "is_packaged": true,
+    "package_size": 140,
+    "unit": "g",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Майонез",
+    "is_packaged": true,
+    "package_size": 190,
+    "unit": "g",
+    "shelf_life_days": 14
+  },
+  {
+    "name": "Помідори консервовані",
+    "is_packaged": true,
+    "package_size": 400,
+    "unit": "g",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Квасоля консервована",
+    "is_packaged": true,
+    "package_size": 400,
+    "unit": "g",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Кукурудза консервована",
+    "is_packaged": true,
+    "package_size": 340,
+    "unit": "g",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Горошок зелений консервований",
+    "is_packaged": true,
+    "package_size": 400,
+    "unit": "g",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Тунець консервований",
+    "is_packaged": true,
+    "package_size": 160,
+    "unit": "g",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Куряче філе",
+    "is_packaged": true,
+    "package_size": 500,
+    "unit": "g",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Фарш яловичий",
+    "is_packaged": true,
+    "package_size": 500,
+    "unit": "g",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Бекон",
+    "is_packaged": true,
+    "package_size": 200,
+    "unit": "g",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Філе лосося",
+    "is_packaged": true,
+    "package_size": 300,
+    "unit": "g",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Картопля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Цибуля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Морква",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Буряк",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Капуста білокачанна",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Часник",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Помідори",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Огірки",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Перець болгарський",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Печериці",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Яблука",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Лимон",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Сіль",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Чорний перець",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  },
+  {
+    "name": "Вода",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+]
