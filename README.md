@@ -55,8 +55,7 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 | DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт                                             |
 | POST | `/api/menus/{id}/save/` | зберегти меню в історію                                     |
 | GET | `/api/menus/{id}/shopping-list/` | список покупок із меню |                                     |
-| Метод | Шлях | Опис |
-|---|---|---|
+| GET | `/api/menus/{id}/leftovers/` | залишки з упаковок і рецепти, що їх використають |                                     |
 | POST | `/api/auth/register/` | реєстрація |
 | POST | `/api/auth/login/` | вхід, повертає `access` і `refresh` |
 | POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься |
