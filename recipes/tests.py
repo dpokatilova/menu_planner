@@ -173,7 +173,10 @@ class ReferenceDataTests(CatalogTestCase):
 
     def test_diet_tags_list(self):
         response = self.client.get(reverse("diet-tag-list"))
-        self.assertEqual(len(response.data), 2)
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        slugs = [tag["slug"] for tag in response.data]
+        self.assertIn("gluten_free", slugs)
+        self.assertIn("vegetarian", slugs)
 
     def test_products_list(self):
         response = self.client.get(reverse("product-list"))
