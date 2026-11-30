@@ -41,37 +41,40 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 
 Документація: `/api/docs/`, схема: `/api/schema/`.
 
-| Метод | Шлях | Опис                                                        |
-|---|---|-------------------------------------------------------------|
-| POST | `/api/auth/register/` | реєстрація                                                  |
-| POST | `/api/auth/login/` | вхід, повертає `access` і `refresh`                         |
-| POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься                   |
-| POST | `/api/auth/logout/` | `refresh` у чорний список                                   |
-| GET | `/api/auth/me/` | дані користувача та його роль                               |
-| POST | `/api/menus/` | створити меню-чернетку на тиждень (`week_start` — понеділок) |
-| GET | `/api/menus/` | мої меню; `?status=saved` — історія                         |
-| GET, DELETE | `/api/menus/{id}/` | перегляд і видалення меню                                   |
-| POST | `/api/menus/{id}/items/` | додати рецепт (`recipe`, `date`, `meal_type`)               |
-| DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт                                             |
-| POST | `/api/menus/{id}/save/` | зберегти меню в історію                                     |
-| GET | `/api/menus/{id}/shopping-list/` | список покупок із меню |                                     |
-| GET | `/api/menus/{id}/leftovers/` | залишки з упаковок і рецепти, що їх використають |                                     |
-| POST | `/api/auth/register/` | реєстрація |
-| POST | `/api/auth/login/` | вхід, повертає `access` і `refresh` |
-| POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься |
-| POST | `/api/auth/logout/` | `refresh` у чорний список |
-| GET | `/api/auth/me/` | дані користувача та його роль |
-| POST | `/api/menus/` | створити меню-чернетку на тиждень (`week_start` — понеділок) |
-| GET | `/api/menus/` | мої меню; `?status=saved` — історія |
-| GET, DELETE | `/api/menus/{id}/` | перегляд і видалення меню |
-| POST | `/api/menus/{id}/items/` | додати рецепт (`recipe`, `date`, `meal_type`) |
-| DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт |
-| POST | `/api/menus/{id}/save/` | зберегти меню в історію |
-| GET | `/api/recipes/` | каталог схвалених рецептів з фільтрами й пагінацією |
-| GET | `/api/recipes/{id}/` | рецепт з інгредієнтами |
-| GET | `/api/categories/` | довідник категорій |
-| GET | `/api/diet-tags/` | довідник тегів обмежень |
-| GET | `/api/products/` | довідник продуктів |
+| Метод | Шлях | Опис                                                              |
+|---|---|-------------------------------------------------------------------|
+| POST | `/api/auth/register/` | реєстрація                                                        |
+| POST | `/api/auth/login/` | вхід, повертає `access` і `refresh`                               |
+| POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься                         |
+| POST | `/api/auth/logout/` | `refresh` у чорний список                                         |
+| GET | `/api/auth/me/` | дані користувача та його роль                                     |
+| POST | `/api/menus/` | створити меню-чернетку на тиждень (`week_start` — понеділок)      |
+| GET | `/api/menus/` | мої меню; `?status=saved` — історія                               |
+| GET, DELETE | `/api/menus/{id}/` | перегляд і видалення меню                                         |
+| POST | `/api/menus/{id}/items/` | додати рецепт (`recipe`, `date`, `meal_type`)                     |
+| DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт                                                   |
+| POST | `/api/menus/{id}/save/` | зберегти меню в історію                                           |
+| GET | `/api/menus/{id}/shopping-list/` | список покупок із меню                                            |                                     |
+| GET | `/api/menus/{id}/leftovers/` | залишки з упаковок і рецепти, що їх використають                  |                                     |
+| POST | `/api/auth/register/` | реєстрація                                                        |
+| POST | `/api/auth/login/` | вхід, повертає `access` і `refresh`                               |
+| POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься                         |
+| POST | `/api/auth/logout/` | `refresh` у чорний список                                         |
+| GET | `/api/auth/me/` | дані користувача та його роль                                     |
+| POST | `/api/menus/` | створити меню-чернетку на тиждень (`week_start` — понеділок)      |
+| GET | `/api/menus/` | мої меню; `?status=saved` — історія                               |
+| GET, DELETE | `/api/menus/{id}/` | перегляд і видалення меню                                         |
+| POST | `/api/menus/{id}/items/` | додати рецепт (`recipe`, `date`, `meal_type`)                     |
+| DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт                                                   |
+| POST | `/api/menus/{id}/save/` | зберегти меню в історію                                           |
+| GET | `/api/recipes/` | каталог схвалених рецептів з фільтрами й пагінацією               |
+| GET | `/api/recipes/{id}/` | рецепт з інгредієнтами                                            |
+| GET | `/api/categories/` | довідник категорій                                                |
+| GET | `/api/diet-tags/` | довідник тегів обмежень                                           |
+| GET | `/api/products/` | довідник продуктів                                                |
+| POST | `/api/recipes/` | авторизовані - запропонувати рецепт з інгредієнтами               |
+| GET | `/api/recipes/mine/` | авторизовані - свої рецепти всіх статусів з коментарем модератора |
+| GET, PATCH, DELETE | `/api/recipes/mine/{id}/` | автор - редагування й видалення, поки рецепт не схвалено          |
 
 Параметри каталогу: `search`, `category`, `diet_tag` (кілька через кому, рецепт має мати всі),
 `product`, `max_time`, `max_calories`, `ordering`, `page`, `page_size` (до 50).
@@ -135,8 +138,13 @@ python -c "from django.core.management.utils import get_random_secret_key as g; 
 ```bash
 python manage.py migrate
 python manage.py createsuperuser
+python manage.py load_products
+python manage.py create_moderator_group
 python manage.py runserver
 ```
+
+- `load_products` — типові розміри упаковок для продуктів, потрібні для залишків.
+- `create_moderator_group` — група «Модератори» з правами на рецепти й довідники.
 
 ### Тести
 
