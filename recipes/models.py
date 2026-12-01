@@ -4,6 +4,7 @@ from django.conf import settings
 from django.core.validators import MinValueValidator
 from django.db import models
 from django.db.models import Q
+from django.core.exceptions import ValidationError
 
 
 class Unit(models.TextChoices):
@@ -139,6 +140,15 @@ class RecipeIngredient(models.Model):
         validators=[MinValueValidator(Decimal("0.01"))],
     )
     unit = models.CharField(max_length=3, choices=Unit.choices)
+
+    def clean(self):
+        if self.product_id and self.unit != self.product.unit:
+            raise ValidationError(
+                {
+                    "unit": f"Одиниця має збігатися з одиницею продукту "
+                            f"«{self.product.name}»: {self.product.unit}."
+                }
+            )
 
     def __str__(self):
         return f"{self.product} {self.amount} {self.unit}"

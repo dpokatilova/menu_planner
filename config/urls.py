@@ -28,4 +28,7 @@ urlpatterns = [
         name="swagger-ui",
     ),
     path("api/ai/", include("ai.urls")),
+    path("api/", include("menus.urls")),
+    path("api/", include("leftovers.urls")),
+    path("api/", include("recipes.urls")),
 ]
