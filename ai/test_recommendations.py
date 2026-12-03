@@ -80,8 +80,8 @@ class RecommendationsApiTests(TestCase):
         self.ai = patcher.start()
         self.addCleanup(patcher.stop)
 
-        self.lactose_free = DietTag.objects.create(slug="lactose_free", name="Без лактози")
-        self.vegan = DietTag.objects.create(slug="vegan", name="Веган")
+        self.lactose_free, _ = DietTag.objects.get_or_create(slug="lactose_free", defaults={"name": "Без лактози"})
+        self.vegan, _ = DietTag.objects.get_or_create(slug="vegan", defaults={"name": "Веган"})
         self.borsch = self.create_recipe("Борщ", 300, tags=[self.lactose_free])
         self.salad = self.create_recipe("Салат", 150, tags=[self.lactose_free, self.vegan])
         self.dumplings = self.create_recipe("Вареники", 500)
