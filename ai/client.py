@@ -132,3 +132,9 @@ def _parse_json_object(text):
     if not isinstance(result, dict):
         raise AIError("очікувався JSON-об'єкт")
     return result
+
+def ai_is_configured() -> bool:
+    return bool(
+        (os.environ.get("GEMINI_API_KEY") or "").strip()
+        or (os.environ.get("GROQ_API_KEY") or "").strip()
+    )
