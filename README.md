@@ -10,6 +10,8 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 Призначена для всіх, хто хоче швидко знайти страву за назвою, категорією чи
 продуктом і скласти собі план харчування з автоматичним списком покупок.
 
+Фронтенд: [menu_planner_frontend](https://github.com/dpokatilova/menu_planner_frontend).
+
 ## Ролі
 
 - **Гість:** переглядає каталог рецептів, шукає, фільтрує за категоріями та обмеженнями, сортує за часом приготування і калорійністю.
@@ -56,17 +58,6 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 | POST | `/api/menus/{id}/save/` | зберегти меню в історію                                           |
 | GET | `/api/menus/{id}/shopping-list/` | список покупок із меню                                            |                                     |
 | GET | `/api/menus/{id}/leftovers/` | залишки з упаковок і рецепти, що їх використають                  |                                     |
-| POST | `/api/auth/register/` | реєстрація                                                        |
-| POST | `/api/auth/login/` | вхід, повертає `access` і `refresh`                               |
-| POST | `/api/auth/refresh/` | новий `access`, старий `refresh` гаситься                         |
-| POST | `/api/auth/logout/` | `refresh` у чорний список                                         |
-| GET | `/api/auth/me/` | дані користувача та його роль                                     |
-| POST | `/api/menus/` | створити меню-чернетку на тиждень (`week_start` — понеділок)      |
-| GET | `/api/menus/` | мої меню; `?status=saved` — історія                               |
-| GET, DELETE | `/api/menus/{id}/` | перегляд і видалення меню                                         |
-| POST | `/api/menus/{id}/items/` | додати рецепт (`recipe`, `date`, `meal_type`)                     |
-| DELETE | `/api/menus/{id}/items/{item_id}/` | прибрати рецепт                                                   |
-| POST | `/api/menus/{id}/save/` | зберегти меню в історію                                           |
 | GET | `/api/recipes/` | каталог схвалених рецептів з фільтрами й пагінацією               |
 | GET | `/api/recipes/{id}/` | рецепт з інгредієнтами                                            |
 | GET | `/api/categories/` | довідник категорій                                                |
@@ -75,9 +66,12 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 | POST | `/api/recipes/` | авторизовані - запропонувати рецепт з інгредієнтами               |
 | GET | `/api/recipes/mine/` | авторизовані - свої рецепти всіх статусів з коментарем модератора |
 | GET, PATCH, DELETE | `/api/recipes/mine/{id}/` | автор - редагування й видалення, поки рецепт не схвалено          |
+| POST | `/api/ai/recommendations/` | авторизовані - підбір рецептів з каталогу за описом обмежень |
 
 Параметри каталогу: `search`, `category`, `diet_tag` (кілька через кому, рецепт має мати всі),
 `product`, `max_time`, `max_calories`, `ordering`, `page`, `page_size` (до 50).
+Якщо AI недоступний, ендпоінт повертає перші відповідні рецепти з `ai_used: false`,
+тож сайт працює й без нього.
 
 ## Запуск проєкта
 
@@ -88,7 +82,7 @@ MenuPlanner — вебплатформа для пошуку рецептів і
 ### Встановлення
 
 ```bash
-git clone <https://github.com/dpokatilova/menu_planner.git>
+git clone https://github.com/dpokatilova/menu_planner.git
 cd menu_planner
 ```
 
@@ -122,10 +116,10 @@ pip install -r requirements.txt
 | `SECRET_KEY` | Секретний ключ Django |
 | `DEBUG` | `True` для розробки, `False` для продакшену |
 | `ALLOWED_HOSTS` | Домени через кому, наприклад `localhost,127.0.0.1` |
-| `CORS_ALLOWED_ORIGINS` | Адреса фронтенду, наприклад `http://localhost:5173` |
-
-### TODO
-- Додати коректну адресу фронта
+| `CORS_ALLOWED_ORIGINS` | Адреси фронтенду: `http://localhost:5500,http://127.0.0.1:5500` |
+| `GEMINI_API_KEY` | Ключ Gemini, потрібен для AI-підбору та імпорту |
+| `GROQ_API_KEY` | Запасний AI-провайдер |
+| `THEMEALDB_API_KEY` | Ключ TheMealDB; без нього використовується тестовий `1` 
 
 Згенерувати `SECRET_KEY`:
 
@@ -137,17 +131,42 @@ python -c "from django.core.management.utils import get_random_secret_key as g; 
 
 ```bash
 python manage.py migrate
+python manage.py loaddata imported_recipes
 python manage.py createsuperuser
-python manage.py load_products
 python manage.py create_moderator_group
 python manage.py runserver
 ```
-
-- `load_products` — типові розміри упаковок для продуктів, потрібні для залишків.
+- `loaddata imported_recipes` — демонстраційні рецепти, продукти, категорії й теги.
+  Без них каталог буде порожній.
 - `create_moderator_group` — група «Модератори» з правами на рецепти й довідники.
+
+Щоб зробити користувача модератором, поставте йому `is_staff` в адмінці
+й додайте в групу «Модератори».
+
+### Додаткові команди
+
+```bash
+python manage.py load_products                      # типові розміри упаковок, якщо розгортаєте без фікстури
+python manage.py import_recipes --limit 20 --delay 5
+```
+
+`import_recipes` тягне рецепти з TheMealDB, пропускає їх через AI (переклад, теги,
+калорії, нормалізація інгредієнтів) і зберігає зі статусом `pending`.
+`--limit` — скільки обробити, `--delay` — пауза між викликами AI,
+`--dry-run` — показати результат, нічого не зберігаючи.
 
 ### Тести
 
 ```bash
 python manage.py test
 ```
+
+## Внесок
+
+**Покатілова Дар'я:** структура проєкту й моделі, автентифікація JWT і ролі,
+каталог рецептів, меню на тиждень, список покупок, рецепти від користувачів
+і модерація в адмінці.
+
+**Скулиш Христина:** AI-клієнт і AI-підбір рецептів, імпорт з TheMealDB,
+залишки продуктів, типові розміри упаковок.
+
