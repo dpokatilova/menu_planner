@@ -1,5 +1,135 @@
 [
 {
+  "model": "recipes.category",
+  "pk": 1,
+  "fields": {
+    "name": "Основна страва",
+    "slug": "main-course",
+    "kind": "meal_type"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 2,
+  "fields": {
+    "name": "Гарнір",
+    "slug": "side-dish",
+    "kind": "meal_type"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 3,
+  "fields": {
+    "name": "Китайська кухня",
+    "slug": "chinese-cuisine",
+    "kind": "cuisine"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 4,
+  "fields": {
+    "name": "Іспанська кухня",
+    "slug": "spanish-cuisine",
+    "kind": "cuisine"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 5,
+  "fields": {
+    "name": "Турецька кухня",
+    "slug": "turkish-cuisine",
+    "kind": "cuisine"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 6,
+  "fields": {
+    "name": "Закуска",
+    "slug": "starter",
+    "kind": "meal_type"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 7,
+  "fields": {
+    "name": "Десерт",
+    "slug": "dessert",
+    "kind": "meal_type"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 8,
+  "fields": {
+    "name": "Сніданок",
+    "slug": "breakfast",
+    "kind": "meal_type"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 9,
+  "fields": {
+    "name": "Малайзійська кухня",
+    "slug": "malaysian-cuisine",
+    "kind": "cuisine"
+  }
+},
+{
+  "model": "recipes.category",
+  "pk": 10,
+  "fields": {
+    "name": "Британська кухня",
+    "slug": "british-cuisine",
+    "kind": "cuisine"
+  }
+},
+{
+  "model": "recipes.diettag",
+  "pk": 1,
+  "fields": {
+    "slug": "gluten_free",
+    "name": "Без глютену"
+  }
+},
+{
+  "model": "recipes.diettag",
+  "pk": 2,
+  "fields": {
+    "slug": "lactose_free",
+    "name": "Без лактози"
+  }
+},
+{
+  "model": "recipes.diettag",
+  "pk": 3,
+  "fields": {
+    "slug": "vegetarian",
+    "name": "Вегетаріанське"
+  }
+},
+{
+  "model": "recipes.diettag",
+  "pk": 4,
+  "fields": {
+    "slug": "vegan",
+    "name": "Веганське"
+  }
+},
+{
+  "model": "recipes.diettag",
+  "pk": 5,
+  "fields": {
+    "slug": "nut_free",
+    "name": "Без горіхів"
+  }
+},
+{
   "model": "recipes.product",
   "pk": 1,
   "fields": {
