@@ -1,0 +1,5207 @@
+[
+{
+  "model": "recipes.product",
+  "pk": 1,
+  "fields": {
+    "name": "Сметана",
+    "is_packaged": true,
+    "package_size": "250.00",
+    "unit": "g",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 2,
+  "fields": {
+    "name": "Молоко",
+    "is_packaged": true,
+    "package_size": "1000.00",
+    "unit": "ml",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 3,
+  "fields": {
+    "name": "Вершки",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "ml",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 4,
+  "fields": {
+    "name": "Масло вершкове",
+    "is_packaged": true,
+    "package_size": "180.00",
+    "unit": "g",
+    "shelf_life_days": 30
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 5,
+  "fields": {
+    "name": "Сир твердий",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "g",
+    "shelf_life_days": 14
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 6,
+  "fields": {
+    "name": "Сир кисломолочний",
+    "is_packaged": true,
+    "package_size": "350.00",
+    "unit": "g",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 7,
+  "fields": {
+    "name": "Йогурт натуральний",
+    "is_packaged": true,
+    "package_size": "350.00",
+    "unit": "g",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 8,
+  "fields": {
+    "name": "Моцарела",
+    "is_packaged": true,
+    "package_size": "125.00",
+    "unit": "g",
+    "shelf_life_days": 5
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 9,
+  "fields": {
+    "name": "Пармезан",
+    "is_packaged": true,
+    "package_size": "150.00",
+    "unit": "g",
+    "shelf_life_days": 30
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 10,
+  "fields": {
+    "name": "Фета",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "g",
+    "shelf_life_days": 7
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 11,
+  "fields": {
+    "name": "Яйця",
+    "is_packaged": true,
+    "package_size": "10.00",
+    "unit": "pcs",
+    "shelf_life_days": 25
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 12,
+  "fields": {
+    "name": "Борошно",
+    "is_packaged": true,
+    "package_size": "1000.00",
+    "unit": "g",
+    "shelf_life_days": 365
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 13,
+  "fields": {
+    "name": "Цукор",
+    "is_packaged": true,
+    "package_size": "1000.00",
+    "unit": "g",
+    "shelf_life_days": 730
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 14,
+  "fields": {
+    "name": "Рис",
+    "is_packaged": true,
+    "package_size": "800.00",
+    "unit": "g",
+    "shelf_life_days": 365
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 15,
+  "fields": {
+    "name": "Гречка",
+    "is_packaged": true,
+    "package_size": "800.00",
+    "unit": "g",
+    "shelf_life_days": 365
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 16,
+  "fields": {
+    "name": "Макарони",
+    "is_packaged": true,
+    "package_size": "400.00",
+    "unit": "g",
+    "shelf_life_days": 365
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 17,
+  "fields": {
+    "name": "Вівсяні пластівці",
+    "is_packaged": true,
+    "package_size": "500.00",
+    "unit": "g",
+    "shelf_life_days": 180
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 18,
+  "fields": {
+    "name": "Сухарі панірувальні",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "g",
+    "shelf_life_days": 180
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 19,
+  "fields": {
+    "name": "Олія соняшникова",
+    "is_packaged": true,
+    "package_size": "850.00",
+    "unit": "ml",
+    "shelf_life_days": 180
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 20,
+  "fields": {
+    "name": "Олія оливкова",
+    "is_packaged": true,
+    "package_size": "500.00",
+    "unit": "ml",
+    "shelf_life_days": 180
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 21,
+  "fields": {
+    "name": "Соєвий соус",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "ml",
+    "shelf_life_days": 90
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 22,
+  "fields": {
+    "name": "Томатна паста",
+    "is_packaged": true,
+    "package_size": "140.00",
+    "unit": "g",
+    "shelf_life_days": 7
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 23,
+  "fields": {
+    "name": "Майонез",
+    "is_packaged": true,
+    "package_size": "190.00",
+    "unit": "g",
+    "shelf_life_days": 14
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 24,
+  "fields": {
+    "name": "Помідори консервовані",
+    "is_packaged": true,
+    "package_size": "400.00",
+    "unit": "g",
+    "shelf_life_days": 3
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 25,
+  "fields": {
+    "name": "Квасоля консервована",
+    "is_packaged": true,
+    "package_size": "400.00",
+    "unit": "g",
+    "shelf_life_days": 3
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 26,
+  "fields": {
+    "name": "Кукурудза консервована",
+    "is_packaged": true,
+    "package_size": "340.00",
+    "unit": "g",
+    "shelf_life_days": 3
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 27,
+  "fields": {
+    "name": "Горошок зелений консервований",
+    "is_packaged": true,
+    "package_size": "400.00",
+    "unit": "g",
+    "shelf_life_days": 3
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 28,
+  "fields": {
+    "name": "Тунець консервований",
+    "is_packaged": true,
+    "package_size": "160.00",
+    "unit": "g",
+    "shelf_life_days": 3
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 29,
+  "fields": {
+    "name": "Куряче філе",
+    "is_packaged": true,
+    "package_size": "500.00",
+    "unit": "g",
+    "shelf_life_days": 2
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 30,
+  "fields": {
+    "name": "Фарш яловичий",
+    "is_packaged": true,
+    "package_size": "500.00",
+    "unit": "g",
+    "shelf_life_days": 2
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 31,
+  "fields": {
+    "name": "Бекон",
+    "is_packaged": true,
+    "package_size": "200.00",
+    "unit": "g",
+    "shelf_life_days": 7
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 32,
+  "fields": {
+    "name": "Філе лосося",
+    "is_packaged": true,
+    "package_size": "300.00",
+    "unit": "g",
+    "shelf_life_days": 2
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 33,
+  "fields": {
+    "name": "Картопля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 34,
+  "fields": {
+    "name": "Цибуля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 35,
+  "fields": {
+    "name": "Морква",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 36,
+  "fields": {
+    "name": "Буряк",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 37,
+  "fields": {
+    "name": "Капуста білокачанна",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 38,
+  "fields": {
+    "name": "Часник",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 39,
+  "fields": {
+    "name": "Помідори",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 40,
+  "fields": {
+    "name": "Огірки",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 41,
+  "fields": {
+    "name": "Перець болгарський",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 42,
+  "fields": {
+    "name": "Печериці",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 43,
+  "fields": {
+    "name": "Яблука",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 44,
+  "fields": {
+    "name": "Лимон",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 45,
+  "fields": {
+    "name": "Сіль",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 46,
+  "fields": {
+    "name": "Чорний перець",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 47,
+  "fields": {
+    "name": "Вода",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 48,
+  "fields": {
+    "name": "Чорноока квасоля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 49,
+  "fields": {
+    "name": "Зелене чилі",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 50,
+  "fields": {
+    "name": "Паприка",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 51,
+  "fields": {
+    "name": "Розпушувач",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 52,
+  "fields": {
+    "name": "Імбир",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 53,
+  "fields": {
+    "name": "Червоне чилі",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 54,
+  "fields": {
+    "name": "Креветки",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 55,
+  "fields": {
+    "name": "Кінза",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 56,
+  "fields": {
+    "name": "Лайм",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 57,
+  "fields": {
+    "name": "Насіння ахіоте",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 58,
+  "fields": {
+    "name": "Фарш свинячий",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 59,
+  "fields": {
+    "name": "Зелений лук",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 60,
+  "fields": {
+    "name": "Рисовий оцет",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 61,
+  "fields": {
+    "name": "Листки для яєць в тесті",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 62,
+  "fields": {
+    "name": "Соус качиний",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 63,
+  "fields": {
+    "name": "Соус сливовий",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 64,
+  "fields": {
+    "name": "Базилік",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 65,
+  "fields": {
+    "name": "Фарш з баранини",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 66,
+  "fields": {
+    "name": "Пластівці чилі",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 67,
+  "fields": {
+    "name": "Авокадо",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 68,
+  "fields": {
+    "name": "Перець хабанеро",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 69,
+  "fields": {
+    "name": "Оцет",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 70,
+  "fields": {
+    "name": "Білий хліб",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 71,
+  "fields": {
+    "name": "Мигдаль",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 72,
+  "fields": {
+    "name": "Кукурудзяний крохмаль",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 73,
+  "fields": {
+    "name": "Яєчні жовтки",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 74,
+  "fields": {
+    "name": "Лимонна цедра",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 75,
+  "fields": {
+    "name": "Варене згущене молоко",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 76,
+  "fields": {
+    "name": "Кокосова стружка",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 77,
+  "fields": {
+    "name": "Манна крупа",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 78,
+  "fields": {
+    "name": "Кориця",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 79,
+  "fields": {
+    "name": "Кмин",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 80,
+  "fields": {
+    "name": "Чебрець",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 81,
+  "fields": {
+    "name": "Лавровий лист",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 82,
+  "fields": {
+    "name": "Лимонний сік",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 83,
+  "fields": {
+    "name": "Петрушка",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 84,
+  "fields": {
+    "name": "Рас-ель-ханут",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 85,
+  "fields": {
+    "name": "Кукурудзяна крупа",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 86,
+  "fields": {
+    "name": "Свіжий сир",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 87,
+  "fields": {
+    "name": "Філе риби",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 88,
+  "fields": {
+    "name": "Кокосове молоко",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 89,
+  "fields": {
+    "name": "Червона паста карі",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 90,
+  "fields": {
+    "name": "Рибний соус",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 91,
+  "fields": {
+    "name": "Курячий бульйон",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 92,
+  "fields": {
+    "name": "Листя кафір-лайма",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 93,
+  "fields": {
+    "name": "Бананове листя",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 94,
+  "fields": {
+    "name": "Баклажан",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 95,
+  "fields": {
+    "name": "Шпинат",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 96,
+  "fields": {
+    "name": "Гарбуз",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 97,
+  "fields": {
+    "name": "Золотистий сироп",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 98,
+  "fields": {
+    "name": "Харчова сода",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 99,
+  "fields": {
+    "name": "Арахісова паста",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 100,
+  "fields": {
+    "name": "Ожина",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 101,
+  "fields": {
+    "name": "Морозиво",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 102,
+  "fields": {
+    "name": "Ванільний екстракт",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 103,
+  "fields": {
+    "name": "Печиво",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 104,
+  "fields": {
+    "name": "Мигдальний екстракт",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 105,
+  "fields": {
+    "name": "Кулінарний жир",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 106,
+  "fields": {
+    "name": "Кунжут",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 107,
+  "fields": {
+    "name": "Маскарпоне",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 108,
+  "fields": {
+    "name": "Цукрова пудра",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 109,
+  "fields": {
+    "name": "Вода з квіток апельсина",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 110,
+  "fields": {
+    "name": "Безе",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 111,
+  "fields": {
+    "name": "Абрикос",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 112,
+  "fields": {
+    "name": "Рахат-лукум",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 113,
+  "fields": {
+    "name": "М'ята",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 114,
+  "fields": {
+    "name": "Кукурудзяна арепа з моцарелою",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 115,
+  "fields": {
+    "name": "Смажені стиглі банани",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 116,
+  "fields": {
+    "name": "Чорна квасоля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 117,
+  "fields": {
+    "name": "Соус піко-де-гайо",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 118,
+  "fields": {
+    "name": "Тушковане м'ясо",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 119,
+  "fields": {
+    "name": "Яловичина",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 120,
+  "fields": {
+    "name": "Орегано",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 121,
+  "fields": {
+    "name": "Листкове тісто",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 122,
+  "fields": {
+    "name": "Ванільний цукор",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 123,
+  "fields": {
+    "name": "Кардамон",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 124,
+  "fields": {
+    "name": "Інжир",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 125,
+  "fields": {
+    "name": "Волоські горіхи",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "pcs",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 126,
+  "fields": {
+    "name": "Свиняча грудинка",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 127,
+  "fields": {
+    "name": "Кров'яна ковбаса",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 128,
+  "fields": {
+    "name": "Квасоля",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 129,
+  "fields": {
+    "name": "Шафран",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 130,
+  "fields": {
+    "name": "Біле вино",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 131,
+  "fields": {
+    "name": "Рибний бульйон",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "ml",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.product",
+  "pk": 132,
+  "fields": {
+    "name": "Кальмар",
+    "is_packaged": false,
+    "package_size": null,
+    "unit": "g",
+    "shelf_life_days": null
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 1,
+  "fields": {
+    "title": "Акараже: фріттери з чорноокої квасолі з начинкою з креветок",
+    "title_lower": "акараже: фріттери з чорноокої квасолі з начинкою з креветок",
+    "description": "Традиційні бразильські фріттери з чорноокої квасолі, смажені до золотистої скоринки. Наповнені ароматною начинкою з креветок, імбиру та лайму.",
+    "instructions": "Крок 1: Приготуйте начинку, покладевши цибулю, імбир, часник, чилі та трохи солі в блендер. Збийте до однорідної маси. Розігрійте олію в сковорідці та влийте пюре. Смажте 5 хвилин або до готовності. Додайте креветки, томати та нарізану кінзу. Вичавіть сік лайма та додайте сіль за смаком. Готуйте ще 3 хвилини, доки креветки не стануть готовими. Зніміть з вогню.\n\nКрок 2: Злийте та промийте чорнооку квасолю. Покладіть у блендер разом з часником та чилі. Збийте до однорідної маси. Перекладіть у миску та додайте цибулю, борошно, сіль, паприку та розпушувач. Перемішайте та сформуйте 16 кульок.\n\nКрок 3: Розігрійте духовку до 190°C (170°C з конвекцією). Розігрійте 8 см пальмової або рослинної олії в вокі або важкій сковорідці. Коли маленький шматочок хліба почне шипіти, опустіть 4-5 кульок у олію. Смажте до золотистої та хрусткої скоринки, приблизно 4-5 хвилин. Дайте стікати на паперовому рушнику та повторіть, доки не будуть готові всі. Можна тримати їх теплими в духовці, поки готуєте решту. Розріжте фріттери навпіл вздовж центру та покладіть начинку з креветок. Подавайте з гострим соусом.",
+    "image_url": "https://www.themealdb.com/images/media/meals/dxs5t71782678369.jpg",
+    "cooking_time_min": 30,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53483",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T17:06:50.295Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      5,
+      2
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 2,
+  "fields": {
+    "title": "Олія з ахіоте (Aceite Achiotado)",
+    "title_lower": "олія з ахіоте (aceite achiotado)",
+    "description": "Ароматна олія, просочена насінням ахіоте, яка додає стравам характерний золотистий колір та пекінський смак. Ідеально підходить для маринадів, заправки салатів або поливання готових страв.",
+    "instructions": "Розігрійте рослинну або оливкову олію та насіння ахіоте в невеликій сковорідці на середньому вогні протягом 2-3 хвилин. Не дозволяйте насінню почорніти. Зніміть сковорідку з вогню та дайте олії настоятися ще 5 хвилин. Пріфільтруйте олію та зберігайте в скляній банці з герметичною кришкою при кімнатній температурі до 15 днів.",
+    "image_url": "https://www.themealdb.com/images/media/meals/iuws3q1783801530.jpg",
+    "cooking_time_min": 10,
+    "calories": 1800,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53527",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T17:16:58.716Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 3,
+  "fields": {
+    "title": "Яйця в тесті (Егг-рол) у фритюрі",
+    "title_lower": "яйця в тесті (егг-рол) у фритюрі",
+    "description": "Хрусткі китайські яйця в тесті з начинкою з свинини, капусти та овочів. Ідеальна закуска, яку можна приготувати в аерофритері або на сковороді.",
+    "instructions": "Альтернативний спосіб смаження на сковороді: Якщо у вас немає аерофритера, можна приготувати яйця в тесті традиційним способом. Додайте достатню кількість олії в середню сковороду з високими бортами, щоб олія піднімалася приблизно на 1,25 см по боках. Розігрійте олію на середньому вогні до 175°C. Додайте яйця в тесті та смажте 3-4 хвилини, переверніть і смажте ще 3-4 хвилини до золотисто-коричневого кольору. Вийміть і дайте їм стекти та охолонути на паперових рушниках.\n\nПриготування начинки: На середньому вогні в великій сковороді додайте оливкову олію разом із фаршем зі свинини або курки. Розсипте м'ясо лопаткою або дерев'яною ложкою під час смаження. Готуйте, поки м'ясо не буде повністю готове, 6-8 хвилин.\n\nДодайте часник, імбир, моркву, зелений лук та капусту. Продовжуйте готувати, поки капуста не стане м'якою, ще 3-4 хвилини, періодично перемішуючи. Приправте начинку соєвим соусом та рисовим оцтом, зніміть з вогню та дайте охолонути. (Цю начинку можна приготувати заздалегідь.)\n\nЗбирання яєць в тесті: Покладіть один листок для яєць в тесті на суху поверхню так, щоб один кут квадратика був спрямований на вас (як ромб). Покладіть приблизно 60 мл суміші для начинки в центр листка.\n\nЗмочіть пальці водою та проведіть ними по краях листка. Потім складіть краї листка до центру та почніть загортати яйце в тесті від себе, формуючи щільний циліндр. Покладіть на тарілку та повторюйте, поки не закінчиться начинка. Ви повинні отримати щонайменше дюжину яєць в тесті.\n\nГотування в аерофритері: Покладіть яйця в тесті в кошик аерофритера. Легко обприскайте або змастіть їх олією. Додайте стільки, скільки вміщується без стосів, переконуючись, що вони не торкаються один одного. Повітря має циркулювати навколо них. Змастіть яйця в тесті легким шаром олії.\n\nПоставте кошик в аерофритер і встановіть температуру 175°C. Готуйте 6-7 хвилин, потім переверніть яйця в тесті, змастіть олією з нижнього боку та готуйте ще 4-5 хвилин.\n\nГотові яйця в тесті повинні бути золотисто-коричневими та хрусткими! Подавайте одразу.",
+    "image_url": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+    "cooking_time_min": 25,
+    "calories": 250,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53373",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T17:17:43.857Z",
+    "categories": [
+      2,
+      3
+    ],
+    "diet_tags": [
+      5,
+      2
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 4,
+  "fields": {
+    "title": "Картопля брава в аерофрі",
+    "title_lower": "картопля брава в аерофрі",
+    "description": "Хрустка картопля, запечена в аерофрі, подана з ароматним томатним соусом на базі паприки та часнику. Ідеальний вегетаріанський перекус або гарнір.",
+    "instructions": "Крок 1: Замочіть картоплю в щойно звареній воді на 30 хвилин, потім злийте воду та дайте їй висохнути протягом 5 хвилин. Розігрійте аерофрі до 200°C. Висипте картоплю в миску, збризніть 1 столовою ложкою олії та додайте по 1/2 чайної ложки солі та свіжомеленого чорного перцю. Перемішайте, щоб картопля рівномірно вкрилася приправами, потім перекладіть у кошик аерофрі та готуйте 20-30 хвилин, доки не стане хрусткою та золотистою.\n\nКрок 2: Тим часом розігрійте залишок олії в невеликій сковорідці на середньому вогні та обсмажте цибулю 8-10 хвилин, доки вона не стане м'якою, але не підрум'яниться. Додайте часник і готуйте 1 хвилину, потім додайте паприку та готуйте ще 30 секунд. Вмішайте томатну пасту, готуйте 1 хвилину, потім додайте нарізані помідори. Готуйте на середньому вогні 5-10 хвилин, доки соус не загусне.\n\nКрок 3: Коли картопля буде готова, перекладіть її на тарілку та полийте томатним соусом. Посипте листками базиліка та подавайте.",
+    "image_url": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg",
+    "cooking_time_min": 40,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53158",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T17:17:57.862Z",
+    "categories": [
+      4,
+      1
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 5,
+  "fields": {
+    "title": "Адана-кебаб",
+    "title_lower": "адана-кебаб",
+    "description": "Традиційний турецький кебаб із пряного баранячого фаршу, обсмажений на грилі або в духовці. Це соковита та ароматна страва, яка ідеально підходить для вечері.",
+    "instructions": "Крок 1: Дрібно подрібніть перець у кухонному комбайні, потім перекладіть у сито і відіжміть сік. Змішайте в мисці фарш, перець, пасту з червоного перцю, пластівці чилі (pul biber), сіль та 2 ст. л. олії. Вимішуйте масу 2-3 хвилини, поки вона не стане липкою. Накрийте і поставте в холодильник на 2-12 годин. Крок 2: Розігрійте гриль або духовку до 220°C. Розділіть суміш на 8-12 частин. Вологими руками сформуйте довгі ковбаски (кебаби) навколо шампурів або на деку, застеленому пергаментом. Зробіть пальцями невеликі заглиблення вздовж кебабів. Крок 3: Змастіть кебаби олією, що залишилася, і готуйте на грилі 10-12 хвилин або в духовці 16-18 хвилин до рум'яної скоринки.",
+    "image_url": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+    "cooking_time_min": 150,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53262",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:16:21.337Z",
+    "categories": [
+      1,
+      5
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 6,
+  "fields": {
+    "title": "Ахі де Агуакате (Колумбійський гострий соус з авокадо)",
+    "title_lower": "ахі де агуакате (колумбійський гострий соус з авокадо)",
+    "description": "Пікантний та кремовий колумбійський соус, який ідеально підходить до м'яса, риби або як діп для закусок. Цей яскравий соус на основі авокадо додасть свіжості та гостроти будь-якій страві.",
+    "instructions": "Помістіть усі інгредієнти в кухонний комбайн. Збивайте, поки суміш не стане однорідною. Якщо суміш занадто густа, додайте більше соку лайма до досягнення бажаної консистенції.",
+    "image_url": "https://www.themealdb.com/images/media/meals/jyvy8u1783800448.jpg",
+    "cooking_time_min": 10,
+    "calories": 180,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53525",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:16:31.649Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      1,
+      5
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 7,
+  "fields": {
+    "title": "Ахо бланко",
+    "title_lower": "ахо бланко",
+    "description": "Традиційний іспанський холодний суп з мигдалю та хліба. Це освіжаюча страва з ніжним горіховим смаком, ідеальна для спекотних днів.",
+    "instructions": "Крок 1: Покладіть хліб у миску і залийте 350 мл води. Залиште розмокати на 10 хвилин. Крок 2: Збийте блендером хліб, мигдаль, часник, оцет, олію та ще 350 мл води з додаванням 5 г солі до однорідної маси. Крок 3: Поставте суп у холодильник на 1 годину, після чого подавайте, збризнувши олією та додавши дрібку чорного перцю.",
+    "image_url": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+    "cooking_time_min": 80,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53169",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:16:41.912Z",
+    "categories": [
+      4,
+      6
+    ],
+    "diet_tags": [
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 8,
+  "fields": {
+    "title": "Альфахорес",
+    "title_lower": "альфахорес",
+    "description": "Традиційне аргентинське печиво, що складається з двох ніжних пісочних коржиків, з'єднаних вареним згущеним молоком та обкачаних у кокосовій стружці.",
+    "instructions": "Приготування тіста: Збийте вершкове масло з цукром. Додайте яєчні жовтки та лимонну цедру. Поступово вмішайте борошно та кукурудзяний крохмаль, щоб утворилося тісто. Поставте в холодильник на 1 годину. Випікання: Розкачайте тісто, виріжте кружечки та випікайте при 180°C протягом 12-15 хвилин. Дайте охолонути. Збирання: Намажте варене згущене молоко на один коржик і накрийте іншим. Краї обкачайте в кокосовій стружці.",
+    "image_url": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+    "cooking_time_min": 90,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53138",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:16:51.911Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 9,
+  "fields": {
+    "title": "Алжирський хліб Бузген з соусом з печеного перцю",
+    "title_lower": "алжирський хліб бузген з соусом з печеного перцю",
+    "description": "Традиційний алжирський корж, який подається з пікантним соусом із запечених овочів. Це ситна та ароматна страва, ідеальна для спільного споживання.",
+    "instructions": "Розігрійте гриль у духовці. Викладіть болгарський перець та помідори на деко і запікайте близько 8 хвилин, періодично перевертаючи, поки шкірка не почорніє. Остудіть, зніміть шкірку з овочів, видаліть насіння з перцю та покладіть у велику миску. Розігрійте 15 мл оливкової олії на сковороді, додайте подрібнений перець халапеньйо та часник, обсмажте до м'якості. Перекладіть овочі в миску до помідорів та перцю, подрібніть все ножем до грубої консистенції. Для тіста змішайте манку, сіль та 60 мл оливкової олії. Поступово додавайте воду, замішуючи тісто, поки воно не стане еластичним. Розділіть на 6 частин і сформуйте кульки. Розкачайте кожну кульку в корж товщиною близько 0,5 см. Розігрійте по 15 мл оливкової олії для кожного коржа на сковороді та обсмажте до появи коричневих плям і хрусткої скоринки. Готовий хліб загорніть у рушник, поки готуєте решту.",
+    "image_url": "https://www.themealdb.com/images/media/meals/se5vhk1764114880.jpg",
+    "cooking_time_min": 45,
+    "calories": 550,
+    "servings": 6,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53284",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:17:02.790Z",
+    "categories": [
+      2
+    ],
+    "diet_tags": [
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 10,
+  "fields": {
+    "title": "Алжирська морква",
+    "title_lower": "алжирська морква",
+    "description": "Ароматна та ніжна морква, тушкована з прянощами у східному стилі. Це чудова овочева страва, яка ідеально підходить як гарнір.",
+    "instructions": "Встановіть пароварку в каструлю і налийте 360 мл води (або трохи нижче рівня пароварки). Накрийте кришкою і доведіть воду до кипіння на сильному вогні. Додайте нарізану моркву, зменште вогонь до середнього і знову накрийте каструлю. Готуйте на парі до м'якості, приблизно 4-6 хвилин. Відкладіть 120 мл води, що залишилася після варіння. Розігрійте оливкову олію на сковорідці на середньому вогні. Зменште вогонь до мінімуму і додайте сіль, перець, корицю, кмин, часник і чебрець. Готуйте спеції та часник, часто помішуючи, до появи аромату, близько 10 хвилин. Додайте 120 мл відкладеної води та лавровий лист, накрийте кришкою і тушкуйте 20 хвилин. Додайте моркву, добре перемішайте, щоб вона покрилася сумішшю спецій, і прогрійте протягом 2-3 хвилин. Перед подачею збризніть лимонним соком і видаліть лавровий лист.",
+    "image_url": "https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg",
+    "cooking_time_min": 45,
+    "calories": 180,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53282",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:17:13.643Z",
+    "categories": [
+      2
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 11,
+  "fields": {
+    "title": "Алжирська Флафла (салат з болгарського перцю)",
+    "title_lower": "алжирська флафла (салат з болгарського перцю)",
+    "description": "Традиційний алжирський салат із запеченого болгарського перцю з помідорами та цибулею. Це легка та ароматна страва, яка ідеально підходить як закуска або гарнір.",
+    "instructions": "Розігрійте духовку до 230 градусів Цельсія. Викладіть цілі перці на деко, застелене фольгою. Запікайте 30-45 хвилин, поки шкірка не почорніє, а перці не стануть м'якими, перевертаючи їх за потреби. Вийміть перці з духовки та залиште остигати на 10 хвилин. Зніміть шкірку, видаліть плодоніжки та насіння, а м'якоть наріжте шматочками. Розігрійте оливкову олію на сковорідці на середньому вогні. Додайте цибулю і смажте до прозорості близько 5 хвилин. Додайте часник, сіль, перець, нарізаний перець та помідори. Готуйте, помішуючи, ще 5 хвилин до м'якості помідорів.",
+    "image_url": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg",
+    "cooking_time_min": 60,
+    "calories": 120,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53288",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:17:24.708Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 12,
+  "fields": {
+    "title": "Алжирська кефта (м'ясні кульки)",
+    "title_lower": "алжирська кефта (м'ясні кульки)",
+    "description": "Ароматні м'ясні кульки, обсмажені до золотистої скоринки та подані в насиченому томатному соусі з прянощами. Це традиційна страва, яка ідеально підходить для ситної вечері.",
+    "instructions": "Змішайте яловичий фарш з половиною подрібненого часнику та 1 столовою ложкою нарізаної цибулі у великій мисці. Ретельно перемішайте руками. Сформуйте з м'ясної суміші довгасті котлети розміром близько 4 см; у вас має вийти 12-14 штук. Розігрійте велику сковорідку на середньому вогні. Обсмажте котлети порціями до золотистої скоринки з обох боків, поки вони не перестануть бути рожевими всередині, приблизно 10 хвилин. Викладіть готові м'ясні кульки у форму для подачі. Зменште вогонь до середнього і додайте решту цибулі у сковорідку, де смажилося м'ясо. Посоліть і поперчіть. Готуйте, постійно помішуючи, поки цибуля не стане м'якою та прозорою, приблизно 5 хвилин. Додайте решту часнику і готуйте 30 секунд. Додайте нарізані помідори, сушену петрушку та спецію рас-ель-ханут. Влийте воду. Готуйте, поки помідори не стануть м'якими, приблизно 5 хвилин. Полийте м'ясні кульки томатним соусом перед подачею.",
+    "image_url": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+    "cooking_time_min": 30,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53281",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:17:35.398Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 13,
+  "fields": {
+    "title": "Алмохабанас (колумбійський сирний хліб)",
+    "title_lower": "алмохабанас (колумбійський сирний хліб)",
+    "description": "Традиційна колумбійська випічка з м’якого сиру та масарепи, подається теплою.",
+    "instructions": "Розігрійте духовку до 400°F (≈200°C). Змішайте масарепу та сир у кухонному комбайні. Додайте решту інгредієнтів і добре перемішайте. Розділіть тісто на 8 рівних частин і сформуйте кулі. Викладіть кулі на змащений деко і випікайте 25‑30 хвилин, доки вони не стануть золотистими. Подавайте теплими.",
+    "image_url": "https://www.themealdb.com/images/media/meals/ymk7gt1783803106.jpg",
+    "cooking_time_min": 45,
+    "calories": 250,
+    "servings": 8,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53529",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:03.342Z",
+    "categories": [
+      2
+    ],
+    "diet_tags": [
+      1,
+      5,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 14,
+  "fields": {
+    "title": "Амок Трей – Камбоджійське рибне карі",
+    "title_lower": "амок трей – камбоджійське рибне карі",
+    "description": "Ароматне та ніжне камбоджійське карі з риби, приготоване на пару в банановому листі з додаванням кокосового молока та прянощів. Це вишукана страва з кремовою текстурою, яка вражає своїм екзотичним смаком.",
+    "instructions": "1. У середній мисці змішайте кокосове молоко, червону пасту карі, рибний соус, пальмовий цукор і бульйон, збиваючи до однорідності. 2. Розігрійте олію у великій сковорідці на середньому вогні протягом 30 секунд. 3. Влийте суміш кокосового молока в сковорідку і доведіть до легкого кипіння, помішуючи, протягом 3-4 хвилин. 4. Додайте кубики риби та листя кафір-лайма, повністю зануривши їх у соус. 5. Зменште вогонь до мінімуму, накрийте кришкою і готуйте 10 хвилин, поки риба не стане непрозорою. 6. Повільно введіть збите яйце і готуйте ще 2 хвилини, поки соус трохи не загусне. 7. Підготуйте бананове листя, швидко прогрівши його над вогнем для еластичності. 8. Викладіть карі в центр кожного квадрата з листя, щільно загорнувши краї. 9. Помістіть пакунки в пароварку над киплячою водою і готуйте 10 хвилин. 10. Обережно розгорніть пакунки, прикрасьте кінзою та скибочками лайма перед подачею.",
+    "image_url": "https://www.themealdb.com/images/media/meals/diuub11782687570.jpg",
+    "cooking_time_min": 40,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53495",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:14.304Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      1
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 15,
+  "fields": {
+    "title": "Антигуанський сніданок (Чоп-ап)",
+    "title_lower": "антигуанський сніданок (чоп-ап)",
+    "description": "Традиційна антигуанська страва, що являє собою поживне пюре з баклажанів, гарбуза та шпинату. Це корисний та ситний сніданок, багатий на овочі.",
+    "instructions": "Очистіть і наріжте баклажани та гарбуз середніми шматочками. Розігрійте вершкове масло в каструлі середнього розміру на середньому або сильному вогні. Додайте цибулю та часник, пасеруйте 2 хвилини до м'якості, не допускаючи підрум'янювання. Додайте гарбуз і баклажани, готуйте ще 2-3 хвилини. Залийте овочі водою так, щоб вона їх ледь покривала. Доведіть до кипіння, зменште вогонь і варіть до м'якості овочів. Додайте подрібнений шпинат, перемішайте і готуйте ще 3 хвилини. Відкиньте овочеву суміш на друшляк, щоб стекла зайва рідина. Поверніть овочі в каструлю і ретельно розімніть товкачкою для картоплі або вінчиком. Додайте сіль та чорний перець за смаком.",
+    "image_url": "https://www.themealdb.com/images/media/meals/jvjnoh1780086318.jpg",
+    "cooking_time_min": 30,
+    "calories": 220,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53430",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:25.181Z",
+    "categories": [
+      8
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 16,
+  "fields": {
+    "title": "Печиво Анзак",
+    "title_lower": "печиво анзак",
+    "description": "Традиційне австралійське вівсяне печиво, яке вирізняється хрусткою текстурою та приємним карамельним смаком. Це простий і швидкий десерт, що ідеально підходить до чаю.",
+    "instructions": "Крок 1: Розігрійте духовку до 180°C. Змішайте вівсяні пластівці, кокосову стружку, борошно та цукор у мисці. Розтопіть вершкове масло в невеликій каструлі та додайте золотистий сироп. Змішайте харчову соду з 30 мл окропу, а потім додайте цю суміш до масла з сиропом.\nКрок 2: Зробіть заглиблення в центрі сухих інгредієнтів і влийте туди масляну суміш. Обережно перемішайте до однорідності.\nКрок 3: Викладайте тісто ложкою на застелене пергаментом деко, залишаючи відстань близько 2,5 см між печивом. Випікайте порціями 8-10 хвилин до золотистого кольору. Перекладіть на решітку для охолодження.",
+    "image_url": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg",
+    "cooking_time_min": 25,
+    "calories": 280,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53111",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:35.661Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 17,
+  "fields": {
+    "title": "Апам Балік",
+    "title_lower": "апам балік",
+    "description": "Традиційний малайзійський солодкий млинець, наповнений вершковою кукурудзою, арахісом та цукром. Це ідеальний теплий десерт для чаювання.",
+    "instructions": "Змішайте молоко, олію та яйця. Просійте борошно, розпушувач та сіль у суміш. Добре перемішайте до однорідності. Вилийте трохи тіста на сковорідку і розподіліть тонким шаром по краях. Накрийте кришкою на 30-60 секунд, поки не з'являться бульбашки. Додайте вершкове масло, консервовану кукурудзу, подрібнений арахіс та цукор на млинець. Складіть млинець навпіл, коли нижня сторона підрум'яниться. Наріжте на скибочки та подавайте теплим.",
+    "image_url": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
+    "cooking_time_min": 20,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53049",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:45.441Z",
+    "categories": [
+      7,
+      9
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 18,
+  "fields": {
+    "title": "Яблучно-ожиновий крамбл",
+    "title_lower": "яблучно-ожиновий крамбл",
+    "description": "Класичний британський десерт із запечених яблук та ожини під хрусткою скоринкою. Подається теплим із кулькою ванільного морозива.",
+    "instructions": "Розігрійте духовку до 190°C. Змішайте борошно та цукор у великій мисці. Додайте вершкове масло і розітріть пальцями до стану крихти. Рівномірно розподіліть суміш на деку і випікайте 15 хвилин до золотистого кольору. Тим часом для начинки очистьте яблука від шкірки та серцевини, наріжте кубиками по 2 см. У сотейнику розтопіть масло з цукром на середньому вогні до стану карамелі. Додайте яблука, готуйте 3 хвилини. Додайте ожину та корицю, готуйте ще 3 хвилини. Накрийте кришкою, зніміть з вогню і дайте постояти 2-3 хвилини. Викладіть фрукти у форму для запікання, зверху посипте крамблом і запікайте ще 5-10 хвилин. Подавайте з ванільним морозивом.",
+    "image_url": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+    "cooking_time_min": 45,
+    "calories": 380,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "52893",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:18:56.136Z",
+    "categories": [
+      10,
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 19,
+  "fields": {
+    "title": "Яблучний пиріг",
+    "title_lower": "яблучний пиріг",
+    "description": "Класичний голландський яблучний пиріг з ніжним бісквітним тістом та ароматною корицею. Це ідеальний десерт до чаю, який легко готується вдома.",
+    "instructions": "Розігрійте духовку до 180°C. Змастіть форму для випікання маслом та застеліть пергаментом. У великій мисці збийте яйця з цукром до пишної піни, поки об'єм не збільшиться втричі. Просійте борошно і обережно додайте до яєчної суміші, намагаючись зберегти повітряність. Влийте розтоплене і злегка охолоджене вершкове масло, перемішайте. Додайте корицю, дрібку солі та ванільний екстракт. Додайте нарізані кубиками яблука в тісто і обережно перемішайте. Вилийте тісто у підготовлену форму, розрівняйте поверхню. Зверху викладіть скибочки яблук, злегка притиснувши їх. За бажанням посипте мигдалевими пластівцями. Випікайте 45-50 хвилин до готовності. Після випікання дайте пирогу трохи охолонути у формі, потім вийміть його і повністю остудіть на решітці. Перед подачею посипте цукровою пудрою.",
+    "image_url": "https://www.themealdb.com/images/media/meals/c0gmo31766594751.jpg",
+    "cooking_time_min": 60,
+    "calories": 350,
+    "servings": 8,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53380",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:19:07.502Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      5,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 20,
+  "fields": {
+    "title": "Яблучний тарт з франжипаном",
+    "title_lower": "яблучний тарт з франжипаном",
+    "description": "Ніжний десерт з хрусткою основою з печива, соковитими яблуками та ароматним мигдальним кремом. Ідеально підходить для чаювання в колі сім'ї.",
+    "instructions": "Розігрійте духовку до 200°C. Подрібніть печиво на крихту, змішайте з розтопленим маслом і викладіть у форму, щільно притискаючи до дна та бортиків. Поставте в холодильник. Збийте вершкове масло з цукром до пишності, додайте яйця, мелений мигдаль та мигдальний екстракт. Наріжте яблука тонкими скибочками, викладіть на основу, зверху розподіліть мигдальний крем і посипте мигдальними пластівцями. Випікайте 20-25 хвилин до золотистого кольору. Дайте охолонути 15 хвилин перед подачею.",
+    "image_url": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
+    "cooking_time_min": 50,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "52768",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:19:18.452Z",
+    "categories": [
+      10,
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 21,
+  "fields": {
+    "title": "Яблучний пиріг",
+    "title_lower": "яблучний пиріг",
+    "description": "Класичний домашній яблучний пиріг з ніжним тістом та ароматною скоринкою. Ідеальний десерт до чаю, який легко готується з простих інгредієнтів.",
+    "instructions": "Очистьте яблука від шкірки та насіння, наріжте їх скибочками. Збийте яйця з цукром до утворення легкої піни. Змішайте борошно, сіль та розпушувач. Поступово додайте сухі інгредієнти до яєчної суміші, одночасно вливаючи кисле молоко. Вилийте тісто у змащену вершковим маслом форму. Посипте зверху цукром (та корицею за бажанням). Випікайте при температурі 180°C протягом 30 хвилин.",
+    "image_url": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
+    "cooking_time_min": 45,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53575",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:19:29.439Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      5,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 22,
+  "fields": {
+    "title": "Яблучні пиріжки на паличці",
+    "title_lower": "яблучні пиріжки на паличці",
+    "description": "Смачні та оригінальні міні-пиріжки з яблучною начинкою, подані на паличках для зручності. Це ідеальний десерт для вечірок та дитячих свят.",
+    "instructions": "Для тіста змішайте борошно, цукор та сіль у кухонному комбайні. Додайте вершкове масло та кулінарний жир, подрібніть до стану дрібної крихти. Поступово додавайте крижану воду, поки тісто не почне збиратися в кулю. Загорніть у плівку та охолоджуйте годину. Для начинки розтопіть масло, додайте коричневий цукор, спеції, сіль та лимонний сік. Додайте нарізані яблука і тушкуйте 5-7 хвилин, потім охолодіть. Розкачайте тісто, виріжте кружечки. На половину кружечків покладіть паличку, зверху викладіть начинку, накрийте іншим кружечком і запечатайте краї. Змастіть збитим яйцем з водою, посипте цукром і випікайте 15-20 хвилин до золотистого кольору.",
+    "image_url": "https://www.themealdb.com/images/media/meals/ax643t1784731109.jpg",
+    "cooking_time_min": 60,
+    "calories": 350,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53568",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:19:41.081Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 23,
+  "fields": {
+    "title": "Картопляно-яблучне пюре (Hete bliksem)",
+    "title_lower": "картопляно-яблучне пюре (hete bliksem)",
+    "description": "Традиційна нідерландська страва, що поєднує ніжне картопляне пюре з солодкими яблуками та хрустким беконом. Це ситний гарнір з цікавим кисло-солодким смаковим відтінком.",
+    "instructions": "Очистьте картоплю, наріжте її шматочками однакового розміру та варіть у підсоленій воді близько 10 хвилин. Додайте очищені та нарізані яблука разом із паличкою кориці до картоплі. Варіть ще 10 хвилин до готовності. Тим часом обсмажте бекон на сухій сковорідці до хрусткої скоринки, викладіть на паперовий рушник. Окремо обсмажте кілька скибочок яблук на вершковому маслі з додаванням кленового сиропу та кориці до м'якості. Наріжте сир шматочками, вмочіть кожен у збите яйце, а потім у кунжут. Швидко обсмажте сир на розпеченій сковорідці до золотистої скоринки з обох боків. Злийте воду з картоплі та яблук, видаліть паличку кориці та розімніть у пюре, додавши сіль та корицю за смаком.",
+    "image_url": "https://www.themealdb.com/images/media/meals/pa03n41777540582.jpg",
+    "cooking_time_min": 30,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53389",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:19:52.282Z",
+    "categories": [
+      2
+    ],
+    "diet_tags": []
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 24,
+  "fields": {
+    "title": "Десерт з абрикосами та рахат-лукумом",
+    "title_lower": "десерт з абрикосами та рахат-лукумом",
+    "description": "Легкий та вишуканий десерт, що поєднує ніжний крем з маскарпоне, солодкі абрикоси та ароматний турецький лукум. Це ідеальне частування для особливих моментів.",
+    "instructions": "Крок 1: Помістіть маскарпоне, йогурт, цукрову пудру та воду з квіток апельсина у велику миску і збийте до загустіння. Додайте решту інгредієнтів, обережно перемішайте, потім розділіть суміш на 2 десертні склянки або миски та прикрасьте м'ятою за бажанням.",
+    "image_url": "https://www.themealdb.com/images/media/meals/p277uc1764109195.jpg",
+    "cooking_time_min": 15,
+    "calories": 380,
+    "servings": 2,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53276",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:20:02.677Z",
+    "categories": [
+      7,
+      5
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 25,
+  "fields": {
+    "title": "Арепа",
+    "title_lower": "арепа",
+    "description": "Традиційні латиноамериканські коржі з кукурудзяного борошна, які мають хрустку скоринку та м'яку середину. Це універсальна страва, яку можна подавати як гарнір або основу для сендвічів.",
+    "instructions": "Насипте кукурудзяне борошно в миску і поступово додавайте підсолену воду, замішуючи тісто, поки вся вода не вбереться. Дайте тісту відпочити протягом п'яти хвилин. Сформуйте з тіста круглі коржі діаметром близько 7-8 см і товщиною 1-1,5 см. На злегка змащеній олією сковорідці повільно обсмажте арепи до утворення скоринки з обох боків. Потім перекладіть їх у форму для запікання і готуйте в духовці при температурі 180°C приблизно 20 хвилин, поки вони не стануть порожніми всередині при постукуванні.",
+    "image_url": "https://www.themealdb.com/images/media/meals/ejht7k1780092390.jpg",
+    "cooking_time_min": 35,
+    "calories": 220,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53439",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:20:13.414Z",
+    "categories": [
+      2
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 26,
+  "fields": {
+    "title": "Арепа Пабельйон",
+    "title_lower": "арепа пабельйон",
+    "description": "Традиційна венесуельська страва, що складається з кукурудзяного коржика, наповненого тушкованим м'ясом, чорною квасолею, смаженими бананами та помідорами. Це ситна та яскрава страва, яка чудово підходить для поживного обіду.",
+    "instructions": "Підготуйте м'ясо на сковорідці, додавши сіль та перець за смаком. Розігрійте квасолю на середньому вогні, посмажте або приготуйте на грилі стиглі банани згідно з інструкцією на упаковці, а помідор наріжте дрібними кубиками. Відкладіть ці інгредієнти для начинки. Розігрійте гриль або сковорідку та обсмажте арепу з обох боків до золотистої скоринки. За допомогою ножа розріжте арепу з краю посередині, створюючи кишеньку, і наповніть її стиглим бананом, квасолею, м'ясом та нарізаним помідором. Подавайте з невеликою кількістю соусу піко-де-гайо або гуакамоле.",
+    "image_url": "https://www.themealdb.com/images/media/meals/13fg4j1764441982.jpg",
+    "cooking_time_min": 45,
+    "calories": 850,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53334",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:20:24.876Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": []
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 27,
+  "fields": {
+    "title": "Арепа пелуа",
+    "title_lower": "арепа пелуа",
+    "description": "Традиційна венесуельська страва, що складається з кукурудзяних коржиків, начинених ніжною рваною яловичиною та тертим сиром.",
+    "instructions": "Приготуйте м'ясо: покладіть яловичину в каструлю з бульйоном або водою та сіллю. Варіть на повільному вогні близько 2 годин, поки м'ясо не стане м'яким. Вийміть м'ясо, злийте рідину та розберіть його на волокна за допомогою двох виделок. Обсмажте подрібнену цибулю, болгарський перець та часник на олії. Додайте кмин, орегано, паприку та сіль. Додайте м'ясо до овочів і готуйте кілька хвилин. Для тіста змішайте кукурудзяну крупу з теплою водою та сіллю, дайте відпочити 5 хвилин. Розділіть тісто на 6 частин, сформуйте коржики та обсмажте їх на сковорідці по 2-3 хвилини з кожного боку до золотистої скоринки. Розріжте готові арепи збоку, наповніть м'ясною начинкою та посипте тертим сиром.",
+    "image_url": "https://www.themealdb.com/images/media/meals/jgl9qq1764437635.jpg",
+    "cooking_time_min": 150,
+    "calories": 550,
+    "servings": 6,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53329",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:20:38.932Z",
+    "categories": [
+      1
+    ],
+    "diet_tags": [
+      5
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 28,
+  "fields": {
+    "title": "Арнемські дівчата",
+    "title_lower": "арнемські дівчата",
+    "description": "Традиційне нідерландське листкове печиво, посипане ароматною сумішшю цукру, кориці та цедри лайма. Це хрусткі та солодкі ласощі, які ідеально підходять до чаю чи кави.",
+    "instructions": "Розморозьте листкове тісто. Посипте робочу поверхню борошном, складіть листи тіста один на одного і розкачайте їх до товщини одного листа. Виріжте з тіста кружечки або овали за допомогою формочки. Змішайте ванільний цукор з корицею, кардамоном та цедрою лайма. Змастіть тісто збитим яйцем, вмочіть у цукрову суміш і злегка притисніть. Викладіть печиво на деко, застелене пергаментом, і залиште відпочити на 20-25 хвилин. Розігрійте духовку до 180°C. Випікайте печиво близько 25 хвилин до золотистого кольору, поки цукор не карамелізується.",
+    "image_url": "https://www.themealdb.com/images/media/meals/y4t9zg1777628842.jpg",
+    "cooking_time_min": 60,
+    "calories": 280,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53392",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:20:54.277Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 29,
+  "fields": {
+    "title": "Інжир, фарширований волоськими горіхами, у сиропі",
+    "title_lower": "інжир, фарширований волоськими горіхами, у сиропі",
+    "description": "Ніжний десерт із солодкого інжиру, наповненого хрусткими волоськими горіхами та политого густим ароматним сиропом. Це вишукані ласощі, які можна подавати як теплими, так і охолодженими.",
+    "instructions": "1. Підготуйте інжир: зріжте жорсткі частини плодоніжки та розріжте кожен плід навпіл уздовж. 2. Викладіть інжир у невелику сковорідку зрізом догори та додайте воду. 3. Готуйте на середньому вогні протягом 10-15 хвилин, поки інжир не стане м'яким, після чого перекладіть його на тарілку. 4. У сковорідці залишиться сік від інжиру; додайте цукор і варіть на середньому вогні, постійно помішуючи, доки рідина не перетвориться на густий сироп. Зніміть із вогню. 5. Вкладіть половинку волоського горіха в кожну половинку інжиру та полийте зверху приготованим сиропом. 6. Подавайте теплим або охолодженим.",
+    "image_url": "https://www.themealdb.com/images/media/meals/dokbyt1779645030.jpg",
+    "cooking_time_min": 20,
+    "calories": 180,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53406",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:21:05.320Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      1,
+      2,
+      4,
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 30,
+  "fields": {
+    "title": "Arroz al horno (запечений рис)",
+    "title_lower": "arroz al horno (запечений рис)",
+    "description": "Традиційна іспанська страва з рису, запечена зі свининою, беконом та овочами. Це ситна та ароматна страва, яка ідеально підходить для сімейної вечері.",
+    "instructions": "Крок 1: Розігрійте духовку до 200°C. Розігрійте половину олії у глибокій сковороді або формі для запікання. Обсмажте скибочки свинячої грудинки до золотистої скоринки, потім перекладіть у миску. Додайте решту олії, обсмажте кров'яну ковбасу та бекон протягом кількох хвилин, потім вийміть їх. Обсмажте цибулю та перець до м'якості, додайте помідори, часник, паприку та пластівці чилі. Поверніть м'ясо в сковороду, додайте квасолю, бульйон та трави, доведіть до кипіння. Крок 2: Розподіліть рис навколо м'яса, занурюючи його в рідину. Поставте в духовку без кришки на 20 хвилин. Перевірте готовність рису: він має бути м'яким, а рідина — вбратися. Якщо потрібно, запікайте ще 5 хвилин. Крок 3: Перед подачею збризніть лимонним соком та оливковою олією.",
+    "image_url": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg",
+    "cooking_time_min": 45,
+    "calories": 650,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53156",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:21:17.816Z",
+    "categories": [
+      4,
+      1
+    ],
+    "diet_tags": []
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 31,
+  "fields": {
+    "title": "Паелья з креветками та кальмарами",
+    "title_lower": "паелья з креветками та кальмарами",
+    "description": "Традиційна іспанська страва з морепродуктами, рисом та ароматним шафраном. Це ситний та вишуканий обід для всієї родини.",
+    "instructions": "Крок 1: Очистіть більшість креветок, залишивши кілька цілими для прикраси. Розігрійте оливкову олію у великій сковороді та обсмажте цибулю протягом 5 хвилин до м'якості. Додайте лавровий лист, шафран, рис та томатну пасту, готуйте ще 1-2 хвилини, помішуючи.\nКрок 2: Влийте вино і дайте йому покипіти 1-2 хвилини, потім додайте рибний бульйон та 150 мл води. Готуйте 5 хвилин, додайте нарізаний кальмар, посоліть та перемішайте. Доведіть до кипіння, накрийте кришкою і зменште вогонь. Тушкуйте 12 хвилин, додаючи трохи води, якщо суміш стає сухою.\nКрок 3: Зніміть кришку, додайте очищені креветки, викладіть зверху цілі креветки. Накрийте знову і тушкуйте ще 5-6 хвилин, поки креветки не стануть рожевими. Дайте страві постояти кілька хвилин перед подачею.",
+    "image_url": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
+    "cooking_time_min": 30,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53147",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:21:33.355Z",
+    "categories": [
+      4,
+      1
+    ],
+    "diet_tags": [
+      1,
+      5,
+      2
+    ]
+  }
+},
+{
+  "model": "recipes.recipe",
+  "pk": 32,
+  "fields": {
+    "title": "Рисовий пудинг (Arroz con Leche)",
+    "title_lower": "рисовий пудинг (arroz con leche)",
+    "description": "Класичний вершковий десерт з рису, молока та кориці. Це ніжна та солодка страва, яка ідеально підходить для затишного чаювання.",
+    "instructions": "У невеликій каструлі змішайте воду та палички кориці, доведіть до кипіння і варіть 10 хвилин. Вийміть і викиньте палички кориці. Покладіть рис у велику каструлю, додайте воду з-під кориці та варіть на середньому вогні 5 хвилин. Додайте сіль, вершкове масло, ванільний екстракт, 480 мл молока та цукор. Добре перемішайте і варіть без кришки приблизно 15 хвилин. Зменште вогонь до мінімуму. Додайте решту молока та згущене молоко. Перемішайте дерев'яною ложкою. Варіть 1 годину 15 хвилин або доки рисовий пудинг не загусне до бажаної консистенції. Добре перемішайте, зніміть з вогню і дайте охолонути при кімнатній температурі. Консистенція має бути дуже кремовою. Поставте в холодильник мінімум на 1 годину або на ніч.",
+    "image_url": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg",
+    "cooking_time_min": 105,
+    "calories": 450,
+    "servings": 4,
+    "status": "pending",
+    "source": "imported",
+    "external_id": "53522",
+    "ai_enriched": true,
+    "author": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_comment": "",
+    "created_at": "2026-12-02T21:21:43.575Z",
+    "categories": [
+      7
+    ],
+    "diet_tags": [
+      3
+    ]
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 1,
+  "fields": {
+    "recipe": 1,
+    "product": 48,
+    "amount": "800.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 2,
+  "fields": {
+    "recipe": 1,
+    "product": 38,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 3,
+  "fields": {
+    "recipe": 1,
+    "product": 49,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 4,
+  "fields": {
+    "recipe": 1,
+    "product": 34,
+    "amount": "160.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 5,
+  "fields": {
+    "recipe": 1,
+    "product": 12,
+    "amount": "30.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 6,
+  "fields": {
+    "recipe": 1,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 7,
+  "fields": {
+    "recipe": 1,
+    "product": 50,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 8,
+  "fields": {
+    "recipe": 1,
+    "product": 51,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 9,
+  "fields": {
+    "recipe": 1,
+    "product": 19,
+    "amount": "815.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 10,
+  "fields": {
+    "recipe": 1,
+    "product": 52,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 11,
+  "fields": {
+    "recipe": 1,
+    "product": 53,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 12,
+  "fields": {
+    "recipe": 1,
+    "product": 54,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 13,
+  "fields": {
+    "recipe": 1,
+    "product": 39,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 14,
+  "fields": {
+    "recipe": 1,
+    "product": 55,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 15,
+  "fields": {
+    "recipe": 1,
+    "product": 56,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 16,
+  "fields": {
+    "recipe": 2,
+    "product": 19,
+    "amount": "480.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 17,
+  "fields": {
+    "recipe": 2,
+    "product": 57,
+    "amount": "60.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 18,
+  "fields": {
+    "recipe": 3,
+    "product": 20,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 19,
+  "fields": {
+    "recipe": 3,
+    "product": 58,
+    "amount": "454.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 20,
+  "fields": {
+    "recipe": 3,
+    "product": 38,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 21,
+  "fields": {
+    "recipe": 3,
+    "product": 52,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 22,
+  "fields": {
+    "recipe": 3,
+    "product": 35,
+    "amount": "75.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 23,
+  "fields": {
+    "recipe": 3,
+    "product": 59,
+    "amount": "45.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 24,
+  "fields": {
+    "recipe": 3,
+    "product": 37,
+    "amount": "300.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 25,
+  "fields": {
+    "recipe": 3,
+    "product": 21,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 26,
+  "fields": {
+    "recipe": 3,
+    "product": 60,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 27,
+  "fields": {
+    "recipe": 3,
+    "product": 61,
+    "amount": "12.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 28,
+  "fields": {
+    "recipe": 3,
+    "product": 19,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 29,
+  "fields": {
+    "recipe": 3,
+    "product": 62,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 30,
+  "fields": {
+    "recipe": 3,
+    "product": 63,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 31,
+  "fields": {
+    "recipe": 4,
+    "product": 33,
+    "amount": "900.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 32,
+  "fields": {
+    "recipe": 4,
+    "product": 20,
+    "amount": "45.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 33,
+  "fields": {
+    "recipe": 4,
+    "product": 34,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 34,
+  "fields": {
+    "recipe": 4,
+    "product": 38,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 35,
+  "fields": {
+    "recipe": 4,
+    "product": 50,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 36,
+  "fields": {
+    "recipe": 4,
+    "product": 22,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 37,
+  "fields": {
+    "recipe": 4,
+    "product": 24,
+    "amount": "225.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 38,
+  "fields": {
+    "recipe": 4,
+    "product": 64,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 39,
+  "fields": {
+    "recipe": 4,
+    "product": 45,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 40,
+  "fields": {
+    "recipe": 4,
+    "product": 46,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 41,
+  "fields": {
+    "recipe": 5,
+    "product": 41,
+    "amount": "300.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 42,
+  "fields": {
+    "recipe": 5,
+    "product": 65,
+    "amount": "800.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 43,
+  "fields": {
+    "recipe": 5,
+    "product": 22,
+    "amount": "45.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 44,
+  "fields": {
+    "recipe": 5,
+    "product": 66,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 45,
+  "fields": {
+    "recipe": 5,
+    "product": 19,
+    "amount": "60.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 46,
+  "fields": {
+    "recipe": 5,
+    "product": 45,
+    "amount": "8.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 47,
+  "fields": {
+    "recipe": 6,
+    "product": 67,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 48,
+  "fields": {
+    "recipe": 6,
+    "product": 68,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 49,
+  "fields": {
+    "recipe": 6,
+    "product": 11,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 50,
+  "fields": {
+    "recipe": 6,
+    "product": 56,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 51,
+  "fields": {
+    "recipe": 6,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 52,
+  "fields": {
+    "recipe": 6,
+    "product": 69,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 53,
+  "fields": {
+    "recipe": 6,
+    "product": 34,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 54,
+  "fields": {
+    "recipe": 6,
+    "product": 59,
+    "amount": "40.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 55,
+  "fields": {
+    "recipe": 6,
+    "product": 55,
+    "amount": "60.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 56,
+  "fields": {
+    "recipe": 7,
+    "product": 70,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 57,
+  "fields": {
+    "recipe": 7,
+    "product": 71,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 58,
+  "fields": {
+    "recipe": 7,
+    "product": 20,
+    "amount": "50.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 59,
+  "fields": {
+    "recipe": 7,
+    "product": 38,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 60,
+  "fields": {
+    "recipe": 7,
+    "product": 69,
+    "amount": "23.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 61,
+  "fields": {
+    "recipe": 7,
+    "product": 47,
+    "amount": "700.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 62,
+  "fields": {
+    "recipe": 7,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 63,
+  "fields": {
+    "recipe": 7,
+    "product": 46,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 64,
+  "fields": {
+    "recipe": 8,
+    "product": 12,
+    "amount": "300.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 65,
+  "fields": {
+    "recipe": 8,
+    "product": 72,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 66,
+  "fields": {
+    "recipe": 8,
+    "product": 4,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 67,
+  "fields": {
+    "recipe": 8,
+    "product": 13,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 68,
+  "fields": {
+    "recipe": 8,
+    "product": 73,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 69,
+  "fields": {
+    "recipe": 8,
+    "product": 74,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 70,
+  "fields": {
+    "recipe": 8,
+    "product": 75,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 71,
+  "fields": {
+    "recipe": 8,
+    "product": 76,
+    "amount": "50.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 72,
+  "fields": {
+    "recipe": 9,
+    "product": 41,
+    "amount": "400.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 73,
+  "fields": {
+    "recipe": 9,
+    "product": 39,
+    "amount": "600.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 74,
+  "fields": {
+    "recipe": 9,
+    "product": 20,
+    "amount": "165.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 75,
+  "fields": {
+    "recipe": 9,
+    "product": 38,
+    "amount": "20.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 76,
+  "fields": {
+    "recipe": 9,
+    "product": 49,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 77,
+  "fields": {
+    "recipe": 9,
+    "product": 45,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 78,
+  "fields": {
+    "recipe": 9,
+    "product": 77,
+    "amount": "900.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 79,
+  "fields": {
+    "recipe": 9,
+    "product": 47,
+    "amount": "720.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 80,
+  "fields": {
+    "recipe": 10,
+    "product": 47,
+    "amount": "360.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 81,
+  "fields": {
+    "recipe": 10,
+    "product": 35,
+    "amount": "900.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 82,
+  "fields": {
+    "recipe": 10,
+    "product": 20,
+    "amount": "75.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 83,
+  "fields": {
+    "recipe": 10,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 84,
+  "fields": {
+    "recipe": 10,
+    "product": 46,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 85,
+  "fields": {
+    "recipe": 10,
+    "product": 78,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 86,
+  "fields": {
+    "recipe": 10,
+    "product": 79,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 87,
+  "fields": {
+    "recipe": 10,
+    "product": 38,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 88,
+  "fields": {
+    "recipe": 10,
+    "product": 80,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 89,
+  "fields": {
+    "recipe": 10,
+    "product": 81,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 90,
+  "fields": {
+    "recipe": 10,
+    "product": 82,
+    "amount": "5.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 91,
+  "fields": {
+    "recipe": 11,
+    "product": 41,
+    "amount": "600.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 92,
+  "fields": {
+    "recipe": 11,
+    "product": 20,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 93,
+  "fields": {
+    "recipe": 11,
+    "product": 34,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 94,
+  "fields": {
+    "recipe": 11,
+    "product": 38,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 95,
+  "fields": {
+    "recipe": 11,
+    "product": 45,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 96,
+  "fields": {
+    "recipe": 11,
+    "product": 46,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 97,
+  "fields": {
+    "recipe": 11,
+    "product": 39,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 98,
+  "fields": {
+    "recipe": 12,
+    "product": 30,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 99,
+  "fields": {
+    "recipe": 12,
+    "product": 38,
+    "amount": "20.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 100,
+  "fields": {
+    "recipe": 12,
+    "product": 34,
+    "amount": "75.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 101,
+  "fields": {
+    "recipe": 12,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 102,
+  "fields": {
+    "recipe": 12,
+    "product": 46,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 103,
+  "fields": {
+    "recipe": 12,
+    "product": 39,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 104,
+  "fields": {
+    "recipe": 12,
+    "product": 83,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 105,
+  "fields": {
+    "recipe": 12,
+    "product": 47,
+    "amount": "120.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 106,
+  "fields": {
+    "recipe": 12,
+    "product": 84,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 107,
+  "fields": {
+    "recipe": 13,
+    "product": 85,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 108,
+  "fields": {
+    "recipe": 13,
+    "product": 86,
+    "amount": "345.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 109,
+  "fields": {
+    "recipe": 13,
+    "product": 8,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 110,
+  "fields": {
+    "recipe": 13,
+    "product": 4,
+    "amount": "28.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 111,
+  "fields": {
+    "recipe": 13,
+    "product": 51,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 112,
+  "fields": {
+    "recipe": 13,
+    "product": 45,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 113,
+  "fields": {
+    "recipe": 13,
+    "product": 11,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 114,
+  "fields": {
+    "recipe": 13,
+    "product": 2,
+    "amount": "60.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 115,
+  "fields": {
+    "recipe": 14,
+    "product": 87,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 116,
+  "fields": {
+    "recipe": 14,
+    "product": 88,
+    "amount": "400.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 117,
+  "fields": {
+    "recipe": 14,
+    "product": 89,
+    "amount": "30.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 118,
+  "fields": {
+    "recipe": 14,
+    "product": 90,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 119,
+  "fields": {
+    "recipe": 14,
+    "product": 13,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 120,
+  "fields": {
+    "recipe": 14,
+    "product": 91,
+    "amount": "240.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 121,
+  "fields": {
+    "recipe": 14,
+    "product": 11,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 122,
+  "fields": {
+    "recipe": 14,
+    "product": 92,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 123,
+  "fields": {
+    "recipe": 14,
+    "product": 19,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 124,
+  "fields": {
+    "recipe": 14,
+    "product": 93,
+    "amount": "50.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 125,
+  "fields": {
+    "recipe": 14,
+    "product": 55,
+    "amount": "10.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 126,
+  "fields": {
+    "recipe": 14,
+    "product": 56,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 127,
+  "fields": {
+    "recipe": 15,
+    "product": 94,
+    "amount": "1200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 128,
+  "fields": {
+    "recipe": 15,
+    "product": 95,
+    "amount": "225.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 129,
+  "fields": {
+    "recipe": 15,
+    "product": 96,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 130,
+  "fields": {
+    "recipe": 15,
+    "product": 38,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 131,
+  "fields": {
+    "recipe": 15,
+    "product": 34,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 132,
+  "fields": {
+    "recipe": 15,
+    "product": 4,
+    "amount": "60.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 133,
+  "fields": {
+    "recipe": 15,
+    "product": 45,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 134,
+  "fields": {
+    "recipe": 15,
+    "product": 46,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 135,
+  "fields": {
+    "recipe": 16,
+    "product": 17,
+    "amount": "85.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 136,
+  "fields": {
+    "recipe": 16,
+    "product": 76,
+    "amount": "85.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 137,
+  "fields": {
+    "recipe": 16,
+    "product": 12,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 138,
+  "fields": {
+    "recipe": 16,
+    "product": 13,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 139,
+  "fields": {
+    "recipe": 16,
+    "product": 4,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 140,
+  "fields": {
+    "recipe": 16,
+    "product": 97,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 141,
+  "fields": {
+    "recipe": 16,
+    "product": 98,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 142,
+  "fields": {
+    "recipe": 16,
+    "product": 47,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 143,
+  "fields": {
+    "recipe": 17,
+    "product": 2,
+    "amount": "200.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 144,
+  "fields": {
+    "recipe": 17,
+    "product": 19,
+    "amount": "60.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 145,
+  "fields": {
+    "recipe": 17,
+    "product": 11,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 146,
+  "fields": {
+    "recipe": 17,
+    "product": 12,
+    "amount": "1600.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 147,
+  "fields": {
+    "recipe": 17,
+    "product": 51,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 148,
+  "fields": {
+    "recipe": 17,
+    "product": 45,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 149,
+  "fields": {
+    "recipe": 17,
+    "product": 4,
+    "amount": "25.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 150,
+  "fields": {
+    "recipe": 17,
+    "product": 13,
+    "amount": "45.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 151,
+  "fields": {
+    "recipe": 17,
+    "product": 99,
+    "amount": "45.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 152,
+  "fields": {
+    "recipe": 18,
+    "product": 12,
+    "amount": "120.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 153,
+  "fields": {
+    "recipe": 18,
+    "product": 13,
+    "amount": "90.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 154,
+  "fields": {
+    "recipe": 18,
+    "product": 4,
+    "amount": "90.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 155,
+  "fields": {
+    "recipe": 18,
+    "product": 43,
+    "amount": "300.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 156,
+  "fields": {
+    "recipe": 18,
+    "product": 100,
+    "amount": "120.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 157,
+  "fields": {
+    "recipe": 18,
+    "product": 78,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 158,
+  "fields": {
+    "recipe": 18,
+    "product": 101,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 159,
+  "fields": {
+    "recipe": 19,
+    "product": 11,
+    "amount": "4.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 160,
+  "fields": {
+    "recipe": 19,
+    "product": 13,
+    "amount": "210.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 161,
+  "fields": {
+    "recipe": 19,
+    "product": 12,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 162,
+  "fields": {
+    "recipe": 19,
+    "product": 4,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 163,
+  "fields": {
+    "recipe": 19,
+    "product": 102,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 164,
+  "fields": {
+    "recipe": 19,
+    "product": 78,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 165,
+  "fields": {
+    "recipe": 19,
+    "product": 43,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 166,
+  "fields": {
+    "recipe": 19,
+    "product": 45,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 167,
+  "fields": {
+    "recipe": 20,
+    "product": 103,
+    "amount": "175.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 168,
+  "fields": {
+    "recipe": 20,
+    "product": 4,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 169,
+  "fields": {
+    "recipe": 20,
+    "product": 43,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 170,
+  "fields": {
+    "recipe": 20,
+    "product": 13,
+    "amount": "75.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 171,
+  "fields": {
+    "recipe": 20,
+    "product": 11,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 172,
+  "fields": {
+    "recipe": 20,
+    "product": 71,
+    "amount": "125.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 173,
+  "fields": {
+    "recipe": 20,
+    "product": 104,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 174,
+  "fields": {
+    "recipe": 21,
+    "product": 43,
+    "amount": "600.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 175,
+  "fields": {
+    "recipe": 21,
+    "product": 11,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 176,
+  "fields": {
+    "recipe": 21,
+    "product": 13,
+    "amount": "125.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 177,
+  "fields": {
+    "recipe": 21,
+    "product": 12,
+    "amount": "360.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 178,
+  "fields": {
+    "recipe": 21,
+    "product": 45,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 179,
+  "fields": {
+    "recipe": 21,
+    "product": 98,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 180,
+  "fields": {
+    "recipe": 21,
+    "product": 2,
+    "amount": "250.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 181,
+  "fields": {
+    "recipe": 22,
+    "product": 13,
+    "amount": "75.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 182,
+  "fields": {
+    "recipe": 22,
+    "product": 12,
+    "amount": "190.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 183,
+  "fields": {
+    "recipe": 22,
+    "product": 45,
+    "amount": "7.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 184,
+  "fields": {
+    "recipe": 22,
+    "product": 4,
+    "amount": "155.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 185,
+  "fields": {
+    "recipe": 22,
+    "product": 105,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 186,
+  "fields": {
+    "recipe": 22,
+    "product": 47,
+    "amount": "70.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 187,
+  "fields": {
+    "recipe": 22,
+    "product": 43,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 188,
+  "fields": {
+    "recipe": 22,
+    "product": 78,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 189,
+  "fields": {
+    "recipe": 22,
+    "product": 82,
+    "amount": "4.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 190,
+  "fields": {
+    "recipe": 22,
+    "product": 11,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 191,
+  "fields": {
+    "recipe": 23,
+    "product": 43,
+    "amount": "250.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 192,
+  "fields": {
+    "recipe": 23,
+    "product": 33,
+    "amount": "250.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 193,
+  "fields": {
+    "recipe": 23,
+    "product": 78,
+    "amount": "7.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 194,
+  "fields": {
+    "recipe": 23,
+    "product": 13,
+    "amount": "15.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 195,
+  "fields": {
+    "recipe": 23,
+    "product": 31,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 196,
+  "fields": {
+    "recipe": 23,
+    "product": 5,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 197,
+  "fields": {
+    "recipe": 23,
+    "product": 45,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 198,
+  "fields": {
+    "recipe": 23,
+    "product": 11,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 199,
+  "fields": {
+    "recipe": 23,
+    "product": 106,
+    "amount": "50.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 200,
+  "fields": {
+    "recipe": 24,
+    "product": 107,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 201,
+  "fields": {
+    "recipe": 24,
+    "product": 7,
+    "amount": "50.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 202,
+  "fields": {
+    "recipe": 24,
+    "product": 108,
+    "amount": "25.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 203,
+  "fields": {
+    "recipe": 24,
+    "product": 109,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 204,
+  "fields": {
+    "recipe": 24,
+    "product": 110,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 205,
+  "fields": {
+    "recipe": 24,
+    "product": 111,
+    "amount": "3.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 206,
+  "fields": {
+    "recipe": 24,
+    "product": 112,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 207,
+  "fields": {
+    "recipe": 24,
+    "product": 71,
+    "amount": "25.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 208,
+  "fields": {
+    "recipe": 24,
+    "product": 113,
+    "amount": "4.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 209,
+  "fields": {
+    "recipe": 25,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 210,
+  "fields": {
+    "recipe": 25,
+    "product": 85,
+    "amount": "160.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 211,
+  "fields": {
+    "recipe": 25,
+    "product": 47,
+    "amount": "300.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 212,
+  "fields": {
+    "recipe": 26,
+    "product": 114,
+    "amount": "2.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 213,
+  "fields": {
+    "recipe": 26,
+    "product": 115,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 214,
+  "fields": {
+    "recipe": 26,
+    "product": 116,
+    "amount": "400.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 215,
+  "fields": {
+    "recipe": 26,
+    "product": 117,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 216,
+  "fields": {
+    "recipe": 26,
+    "product": 118,
+    "amount": "2000.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 217,
+  "fields": {
+    "recipe": 26,
+    "product": 39,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 218,
+  "fields": {
+    "recipe": 26,
+    "product": 45,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 219,
+  "fields": {
+    "recipe": 26,
+    "product": 46,
+    "amount": "2.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 220,
+  "fields": {
+    "recipe": 27,
+    "product": 119,
+    "amount": "500.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 221,
+  "fields": {
+    "recipe": 27,
+    "product": 34,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 222,
+  "fields": {
+    "recipe": 27,
+    "product": 41,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 223,
+  "fields": {
+    "recipe": 27,
+    "product": 38,
+    "amount": "10.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 224,
+  "fields": {
+    "recipe": 27,
+    "product": 79,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 225,
+  "fields": {
+    "recipe": 27,
+    "product": 120,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 226,
+  "fields": {
+    "recipe": 27,
+    "product": 50,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 227,
+  "fields": {
+    "recipe": 27,
+    "product": 91,
+    "amount": "1000.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 228,
+  "fields": {
+    "recipe": 27,
+    "product": 47,
+    "amount": "600.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 229,
+  "fields": {
+    "recipe": 27,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 230,
+  "fields": {
+    "recipe": 27,
+    "product": 5,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 231,
+  "fields": {
+    "recipe": 27,
+    "product": 20,
+    "amount": "15.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 232,
+  "fields": {
+    "recipe": 28,
+    "product": 121,
+    "amount": "5.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 233,
+  "fields": {
+    "recipe": 28,
+    "product": 122,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 234,
+  "fields": {
+    "recipe": 28,
+    "product": 78,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 235,
+  "fields": {
+    "recipe": 28,
+    "product": 123,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 236,
+  "fields": {
+    "recipe": 28,
+    "product": 56,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 237,
+  "fields": {
+    "recipe": 28,
+    "product": 11,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 238,
+  "fields": {
+    "recipe": 28,
+    "product": 12,
+    "amount": "20.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 239,
+  "fields": {
+    "recipe": 29,
+    "product": 124,
+    "amount": "4.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 240,
+  "fields": {
+    "recipe": 29,
+    "product": 125,
+    "amount": "4.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 241,
+  "fields": {
+    "recipe": 29,
+    "product": 47,
+    "amount": "150.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 242,
+  "fields": {
+    "recipe": 29,
+    "product": 13,
+    "amount": "60.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 243,
+  "fields": {
+    "recipe": 30,
+    "product": 20,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 244,
+  "fields": {
+    "recipe": 30,
+    "product": 126,
+    "amount": "800.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 245,
+  "fields": {
+    "recipe": 30,
+    "product": 127,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 246,
+  "fields": {
+    "recipe": 30,
+    "product": 31,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 247,
+  "fields": {
+    "recipe": 30,
+    "product": 34,
+    "amount": "150.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 248,
+  "fields": {
+    "recipe": 30,
+    "product": 41,
+    "amount": "400.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 249,
+  "fields": {
+    "recipe": 30,
+    "product": 39,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 250,
+  "fields": {
+    "recipe": 30,
+    "product": 38,
+    "amount": "40.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 251,
+  "fields": {
+    "recipe": 30,
+    "product": 50,
+    "amount": "20.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 252,
+  "fields": {
+    "recipe": 30,
+    "product": 66,
+    "amount": "3.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 253,
+  "fields": {
+    "recipe": 30,
+    "product": 128,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 254,
+  "fields": {
+    "recipe": 30,
+    "product": 91,
+    "amount": "1500.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 255,
+  "fields": {
+    "recipe": 30,
+    "product": 80,
+    "amount": "10.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 256,
+  "fields": {
+    "recipe": 30,
+    "product": 14,
+    "amount": "375.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 257,
+  "fields": {
+    "recipe": 30,
+    "product": 82,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 258,
+  "fields": {
+    "recipe": 31,
+    "product": 54,
+    "amount": "480.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 259,
+  "fields": {
+    "recipe": 31,
+    "product": 20,
+    "amount": "30.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 260,
+  "fields": {
+    "recipe": 31,
+    "product": 34,
+    "amount": "100.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 261,
+  "fields": {
+    "recipe": 31,
+    "product": 81,
+    "amount": "1.00",
+    "unit": "pcs"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 262,
+  "fields": {
+    "recipe": 31,
+    "product": 129,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 263,
+  "fields": {
+    "recipe": 31,
+    "product": 14,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 264,
+  "fields": {
+    "recipe": 31,
+    "product": 22,
+    "amount": "30.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 265,
+  "fields": {
+    "recipe": 31,
+    "product": 130,
+    "amount": "200.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 266,
+  "fields": {
+    "recipe": 31,
+    "product": 131,
+    "amount": "650.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 267,
+  "fields": {
+    "recipe": 31,
+    "product": 132,
+    "amount": "450.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 268,
+  "fields": {
+    "recipe": 31,
+    "product": 47,
+    "amount": "150.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 269,
+  "fields": {
+    "recipe": 31,
+    "product": 45,
+    "amount": "5.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 270,
+  "fields": {
+    "recipe": 32,
+    "product": 14,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 271,
+  "fields": {
+    "recipe": 32,
+    "product": 78,
+    "amount": "20.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 272,
+  "fields": {
+    "recipe": 32,
+    "product": 47,
+    "amount": "480.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 273,
+  "fields": {
+    "recipe": 32,
+    "product": 2,
+    "amount": "1440.00",
+    "unit": "ml"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 274,
+  "fields": {
+    "recipe": 32,
+    "product": 45,
+    "amount": "1.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 275,
+  "fields": {
+    "recipe": 32,
+    "product": 4,
+    "amount": "30.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 276,
+  "fields": {
+    "recipe": 32,
+    "product": 102,
+    "amount": "30.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 277,
+  "fields": {
+    "recipe": 32,
+    "product": 13,
+    "amount": "200.00",
+    "unit": "g"
+  }
+},
+{
+  "model": "recipes.recipeingredient",
+  "pk": 278,
+  "fields": {
+    "recipe": 32,
+    "product": 75,
+    "amount": "340.00",
+    "unit": "g"
+  }
+}
+]
